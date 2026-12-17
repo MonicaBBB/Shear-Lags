@@ -1,0 +1,42 @@
+{
+  "title": "Shear lag model of the podocyte foot process network: MATLAB code and data (v2.0)",
+  "upload_type": "software",
+  "version": "2.0",
+  "description": "MATLAB code and digitized morphometric data for the manuscript \"A shear lag model of the podocyte foot process network predicts a mechanical feedback loop driving progressive effacement\" (Journal of the Royal Society Interface, revised submission rsif-2026-0793). Version 2.0 is the corrected code used for the revised manuscript: one script per figure, a single parameter file, a test script that checks the solver against the closed-form solution, and the traced foot process angles (shearlag_corrected/data/traced_angles.csv). See shearlag_corrected/CHANGELOG.md for changes from version 1.0.",
+  "creators": [
+    {
+      "name": "Bi, Mingxuan"
+    },
+    {
+      "name": "Jin, Hanxun"
+    },
+    {
+      "name": "Puapatanakul, Pongpratch"
+    },
+    {
+      "name": "Huang, Yuxuan"
+    },
+    {
+      "name": "Qu, Chengqing"
+    },
+    {
+      "name": "Miner, Jeffrey H."
+    },
+    {
+      "name": "Suleiman, Hani Y."
+    },
+    {
+      "name": "Genin, Guy M."
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "podocyte",
+    "shear lag",
+    "foot process",
+    "glomerular filtration",
+    "mechanobiology",
+    "MATLAB"
+  ],
+  "access_right": "open"
+}
