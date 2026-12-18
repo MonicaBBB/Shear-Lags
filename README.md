@@ -34,12 +34,13 @@ Open MATLAB in `shearlag_corrected` and run:
 | --- | --- | --- |
 | Fig. 3 | `fig3_convergence.m` | `fig3_convergence` |
 | Fig. 4a, 4b | `fig4_stiffness.m` | `fig4a_profiles`, `fig4b_phasemap` |
-| ESM Fig. S1 (collapse onto kconn/K) | `fig4_stiffness.m` | `fig4_supp_collapse` |
-| Fig. 5a, 5b (rho = 1) | `fig5_angle.m` | `fig5a_angle_rho1`, `fig5b_force_rho1` |
-| Fig. 5c, 5d (rho = 10) | `fig5_angle.m` | `fig5a_angle_rho10`, `fig5b_force_rho10` |
+| Fig. 5a, 5b (rho = 10) | `fig5_angle.m` | `fig5a_angle_rho10`, `fig5b_force_rho10` |
 | Fig. 6a (plot; the micrograph insets are not generated here) | `fig6_PAN.m` | `fig6a_PAN_rho1` |
-| ESM Fig. S2 (Fig. 6a for rho = 10) | `fig6_PAN.m` | `fig6a_PAN_rho10` |
 | Fig. 6b | `fig6_PAN.m` | `fig6b_Fmax_vs_N` |
+| ESM Fig. S1 (Fig. 6a for rho = 10) | `fig6_PAN.m` | `fig6a_PAN_rho10` |
+| ESM Fig. S2 (collapse of Fig. 4b onto kconn/K) | `fig4_stiffness.m` | `fig4_supp_collapse` |
+| ESM Fig. S3 (Fig. 5 for rho = 1) | `fig5_angle.m` | `fig5a_angle_rho1`, `fig5b_force_rho1` |
+| ESM Table S1 (traced angles) | data file | `data/traced_angles.csv` |
 | Not in the paper: relative error of the continuum solution | `fig3_convergence.m` | `fig3_supp_continuum_error` |
 
 ## Files
